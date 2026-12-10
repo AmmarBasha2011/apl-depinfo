@@ -3,7 +3,7 @@
  "package": "depinfo",
  "version": "1.0.0",
  "title": "مكتبة depinfo للغة APL",
- "description": "مكتبة depinfo للغة APL. كلمات عربية للغة APL تلف حزمة depinfo.",
+ "description": "عرض اعتماديات الحزم وإصداراتها بأسماء عربية: سجل الخدمات وواجهة العرض.",
  "entry": "depinfo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
